@@ -1,0 +1,39 @@
+# Dependencias
+node_modules/
+
+# Datos operativos (se crean automáticamente al iniciar)
+data/workspace.json
+data/backups/*
+!data/backups/.gitkeep
+
+# Documentos subidos por clientes/usuarios
+storage/documents/*
+!storage/documents/.gitkeep
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Cachés y datos locales generados
+*.log
+coverage/
+.tmp/
+tmp/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editores/IDE
+.vscode/
+.idea/
+
+# Artefactos temporales de pruebas
+qa-artifacts/
+
+__pycache__/
+*.py[cod]
+
+# Logotipos privados de empresas
+/storage/issuer/
