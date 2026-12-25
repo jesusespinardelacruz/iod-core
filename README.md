@@ -2,9 +2,6 @@
   <img src="public/assets/iod-mng.png" alt="IOD CORE — Management Platform" width="210">
 </p>
 
-<h1 align="center">IOD CORE</h1>
-<p align="center"><em>Management Platform</em></p>
-
 <p align="center">
   A local-first business management application for organizing clients, projects, tasks, commercial quotes, PDF exports, and project-based documents from a unified interface.
 </p>
