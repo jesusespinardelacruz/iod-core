@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/assets/iod-mng-black.png" alt="IOD CORE — Management Platform" width="210">
+  <img src="public/assets/iod-mng.png" alt="IOD CORE — Management Platform" width="210">
 </p>
 
 <h1 align="center">IOD CORE</h1>
